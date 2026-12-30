@@ -13,6 +13,7 @@
 
 ### Fixed
 - z-index of sidebar
+- background image url
 
 ### Updated
 
