@@ -69,8 +69,8 @@ if (! defined('ABSPATH')) {
 	$headerImageHeight	= get_theme_mod('header_image_height', 600);
 
 	?>
-	<div id='main-image' style='height:<?php echo esc_attr($headerImageHeight); ?>px;min-height:<?php echo esc_attr($headerImageHeight); ?>px));'>
-		<div class='image' style='background-image: url(<?php echo esc_attr($headerImageUrl); ?>));'>
+	<div id='main-image' style='height:<?php echo esc_attr($headerImageHeight); ?>px;min-height:<?php echo esc_attr($headerImageHeight); ?>px;'>
+		<div class='image' style='background-image: url(<?php echo esc_attr($headerImageUrl); ?>);'>
 		</div>
 		<?php
 		if ($page1 > 0  || $page2 > 0) {
