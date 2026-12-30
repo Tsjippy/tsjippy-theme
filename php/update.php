@@ -22,7 +22,7 @@ add_filter('themes_api', function ($res, $action, $args) {
 	$github					= new TSJIPPY\GITHUB\Github();
 	return $github->pluginData(THEME_PATH, '%TEXTDOMAIN%', 'tsjippy-theme', [
 		'active_installs'	=> 2,
-		'donate_link'		=> 'harmseninnigeria.nl',
+		'donate_link'		=> 'harmsenopmissie.nl',
 		'rating'			=> 5,
 		'ratings'			=> [4, 5, 5, 5, 5, 5],
 		'banners'			=> [
