@@ -9,6 +9,7 @@
 - js update
 - refactored js
 - removed console.log
+- donate link
 
 ### Fixed
 - z-index of sidebar
