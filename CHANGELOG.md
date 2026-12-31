@@ -5,6 +5,15 @@
 ### Added
 
 ### Changed
+
+### Fixed
+
+### Updated
+
+## [3.1.8] - 2026-12-31
+
+
+### Changed
 - wp_enqueue_script to wp_enqueue_script_module
 - js update
 - refactored js
@@ -14,8 +23,6 @@
 ### Fixed
 - z-index of sidebar
 - background image url
-
-### Updated
 
 ## [3.1.6] - 2026-07-13
 
