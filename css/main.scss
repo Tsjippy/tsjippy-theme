@@ -53,6 +53,10 @@ body {
     }
   }
 
+  #primary{
+    min-width: min(900px, 80vw);
+  }
+
   @media (max-width: $mobilewidth) {
     div.inside-article {
       padding: 10px !important;
